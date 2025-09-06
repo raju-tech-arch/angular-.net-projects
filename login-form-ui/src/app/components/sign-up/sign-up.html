@@ -1,0 +1,42 @@
+<div class="row">
+  <div class="col-md-6 col-md-offset-3">
+    <form id="msform" [formGroup]="signupForm" (ngSubmit)="onSubmit()">
+<!-- 
+      <ul id="progressbar">
+        <li class="active">Personal Details</li>
+        <li>Account Setup</li>
+      </ul> -->
+
+      <!-- Step 1: Personal Details
+      <fieldset>
+        <h2 class="fs-title">Personal Details</h2>
+        <input formControlName="firstName" type="text" placeholder="First Name" />
+        <input formControlName="lastName" type="text" placeholder="Last Name" />
+        <input formControlName="phone" type="text" placeholder="Phone (optional)" />
+        <input type="button" name="next" class="next action-button" value="Next"/>
+      </fieldset> -->
+
+      <!-- Step 2: Account Setup -->
+      <fieldset>
+        <h2 class="fs-title">Create your account</h2>
+        <!-- <label>
+          <input type="checkbox" (change)="toggleAdmin($event)" /> I am an Admin
+        </label> -->
+
+        <!-- Username for Customers -->
+        <input formControlName="username" type="text" placeholder="Username (Customer only)" />
+
+        <!-- Email for Admins -->
+        <input formControlName="email" type="text" placeholder="Email (Admin only)" />
+
+        <input formControlName="password" type="password" placeholder="Password" />
+        <input formControlName="confirmPassword" type="password" placeholder="Confirm Password" />
+
+        <button type="submit" class="submit action-button">Register</button>
+
+        <button type="button" class="submit action-button" (click)="goToLogin()">Login</button>
+
+      </fieldset>
+    </form>
+  </div>
+</div>

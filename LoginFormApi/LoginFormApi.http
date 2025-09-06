@@ -1,0 +1,6 @@
+@LoginFormApi_HostAddress = http://localhost:5170
+
+GET {{LoginFormApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

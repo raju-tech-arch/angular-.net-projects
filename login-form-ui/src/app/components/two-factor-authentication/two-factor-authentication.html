@@ -1,0 +1,12 @@
+<div class="modal-backdrop" *ngIf="visible">
+  <div class="modal">
+    <form id="msform" [formGroup]="form" (ngSubmit)="onSubmit()">
+      <fieldset>
+        <h2 class="fs-title">Enter the verification code</h2>
+        <input formControlName="code" type="text" placeholder="Code" />
+        <button type="submit" class="submit action-button">Verify</button>
+        <button type="button" class="action-button" (click)="close()">Cancel</button>
+      </fieldset>
+    </form>
+  </div>
+</div>
